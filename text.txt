@@ -1,0 +1,11 @@
+git init
+git add .
+git branch -m main
+git remote add origin url
+git commit -m "vmi"
+git config user.email "emailcimed"
+git push origin main
+
+1 A c# keretrendszere .NET és különböző függvényeket könyvtárakat biztosít.
+2 
+3 Private, public, protected

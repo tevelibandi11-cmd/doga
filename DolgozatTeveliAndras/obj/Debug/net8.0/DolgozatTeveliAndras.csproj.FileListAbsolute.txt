@@ -1,0 +1,14 @@
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\bin\Debug\net8.0\DolgozatTeveliAndras.exe
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\bin\Debug\net8.0\DolgozatTeveliAndras.deps.json
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\bin\Debug\net8.0\DolgozatTeveliAndras.runtimeconfig.json
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\bin\Debug\net8.0\DolgozatTeveliAndras.dll
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\bin\Debug\net8.0\DolgozatTeveliAndras.pdb
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.AssemblyInfoInputs.cache
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.AssemblyInfo.cs
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.csproj.CoreCompileInputs.cache
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.dll
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\refint\DolgozatTeveliAndras.dll
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.pdb
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\DolgozatTeveliAndras.genruntimeconfig.cache
+C:\Users\teveliandras\source\repos\DolgozatTeveliAndras\DolgozatTeveliAndras\obj\Debug\net8.0\ref\DolgozatTeveliAndras.dll

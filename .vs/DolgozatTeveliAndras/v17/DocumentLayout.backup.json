@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6FEE9A-0017-485C-B0D2-1EAE6C73F3C6}|DolgozatTeveliAndras\\DolgozatTeveliAndras.csproj|c:\\users\\teveliandras\\source\\repos\\dolgozatteveliandras\\dolgozatteveliandras\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F6FEE9A-0017-485C-B0D2-1EAE6C73F3C6}|DolgozatTeveliAndras\\DolgozatTeveliAndras.csproj|solutionrelative:dolgozatteveliandras\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6FEE9A-0017-485C-B0D2-1EAE6C73F3C6}|DolgozatTeveliAndras\\DolgozatTeveliAndras.csproj|c:\\users\\teveliandras\\source\\repos\\dolgozatteveliandras\\dolgozatteveliandras\\konferenciak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F6FEE9A-0017-485C-B0D2-1EAE6C73F3C6}|DolgozatTeveliAndras\\DolgozatTeveliAndras.csproj|solutionrelative:dolgozatteveliandras\\konferenciak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F6FEE9A-0017-485C-B0D2-1EAE6C73F3C6}|DolgozatTeveliAndras\\DolgozatTeveliAndras.csproj|c:\\users\\teveliandras\\source\\repos\\dolgozatteveliandras\\dolgozatteveliandras\\rendezvenyek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F6FEE9A-0017-485C-B0D2-1EAE6C73F3C6}|DolgozatTeveliAndras\\DolgozatTeveliAndras.csproj|solutionrelative:dolgozatteveliandras\\rendezvenyek.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Konferenciak.cs",
+              "DocumentMoniker": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\DolgozatTeveliAndras\\Konferenciak.cs",
+              "RelativeDocumentMoniker": "DolgozatTeveliAndras\\Konferenciak.cs",
+              "ToolTip": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\DolgozatTeveliAndras\\Konferenciak.cs*",
+              "RelativeToolTip": "DolgozatTeveliAndras\\Konferenciak.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T06:10:34.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Rendezvenyek.cs",
+              "DocumentMoniker": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\DolgozatTeveliAndras\\Rendezvenyek.cs",
+              "RelativeDocumentMoniker": "DolgozatTeveliAndras\\Rendezvenyek.cs",
+              "ToolTip": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\DolgozatTeveliAndras\\Rendezvenyek.cs*",
+              "RelativeToolTip": "DolgozatTeveliAndras\\Rendezvenyek.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAAtwCoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:51:33.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\DolgozatTeveliAndras\\Program.cs",
+              "RelativeDocumentMoniker": "DolgozatTeveliAndras\\Program.cs",
+              "ToolTip": "C:\\Users\\teveliandras\\source\\repos\\DolgozatTeveliAndras\\DolgozatTeveliAndras\\Program.cs*",
+              "RelativeToolTip": "DolgozatTeveliAndras\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T05:50:26.236Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
